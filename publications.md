@@ -6,6 +6,10 @@ layout: default
 
 ## 2026
 
+Zickenberg, V and **NL Kinlock**. 2026. Past and present land use interact with the plant trait spectrum to affect the invasion success of cultivated plants. *Diversity and Distributions*, 32(12): e70305. [[PDF]](/docs/Zickenberg_Kinlock_2026_DiversDistrib.pdf){:target="_blank"} [[doi]](https://doi.org/10.1111/ddi.70305){:target="_blank"}
+
+**Kinlock, NL**, AJS Davis, L Cai, W Dawson, F Essl, H Kreft, J Pergl, P Py&#0353;ek, P Weigelt, M Winter, and M van Kleunen. 2026. Global patterns of cultivated plant diversity and their implications for invasion. *New Phytologist*, nph.71767. [[PDF]](/docs/Kinlock_et_al_2026_NewPhytol.pdf){:target="_blank"} [[doi]](https://doi.org/10.1111/nph.71767){:target="_blank"}
+
 **Kinlock, NL**, AJS Davis, and M van Kleunen. 2026. WorldCuP: A database of checklists documenting the World's Cultivated Plants and their distributions. *Plants, People, Planet*, ppp3.70274. [[PDF]](/docs/Kinlock_et_al_2026_PPP.pdf){:target="_blank"} [[doi]](https://doi.org/10.1002/ppp3.70274){:target="_blank"}
 
 Omer, A, S Dullinger, J Wessely, B Lenzner, A Garc&#237;a-Rodr&#237;guez, A Schertler, D Moser, A Gattringer, AJS Davis, W Dawson, TS Fristoe, M Greni&#233;, **NL Kinlock**, H Kreft, J Pergl, P Py&#0353;ek, M van Kleunen, P Weigelt, M Winter, D Zurell, F Essl. 2026. The global geography of plant invasion risk under future climate and land-use changes. *Nature Ecology & Evolution*, 10 (5): 952-960. [[doi]](https://doi.org/10.1038/s41559-026-03040-2){:target="_blank"}
